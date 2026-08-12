@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Herencia</title>
+    <link rel="stylesheet" href="./styles/style.css">
+</head>
+<body>
+  <header>
+      <div class="header__contenedor">
+        <a href="#">
+        <img src="#" alt="Logo de CoderCafé" width="48" height="48">
+        <span>CoderCafé</span>
+        </a>
+        <nav aria-label="Navegación principal">
+          <ul>
+            <li><a href="#">Inicio</a></li>
+            <li><a href="#">Menú</a></li>
+            <li><a href="#">Nosotros</a></li>
+            <li><a href="#">Contacto</a></li>
+          </ul>
+        </nav>
+        <button>Reservar mesa</button>
+      </div>
+  </header>
+  <main>
+    <section aria-labelledby="foro-titulo">
+      <h2 id="foro-titulo">Foro de usuarios</h2>
+      <p>Reseñas y opiniones de la comunidad</p>
+  
+    <ul>
+      <li>
+        <article aria-labelledby="review-1-titulo">
+
+            <h3 id="review-1-titulo">Excelente producto</h3>
+            <p>
+              <span itemprop="author">María G.</span> —
+              <time datetime="2026-08-10">10 de agosto de 2026</time>
+            </p>
+            <p aria-label="Calificación: 4 de 5 estrellas">★★★★☆</p>
+  
+          <p>
+            Muy buena relación calidad-precio, llegó antes de lo esperado
+            y el empaque estaba en perfectas condiciones.
+          </p>
+            <button type="button">Útil (12)</button>
+            <button type="button">Responder</button>
+        </article>
+      </li>
+  
+      <li>
+        <article aria-labelledby="review-2-titulo">
+            <h3 id="review-2-titulo">No cumplió mis expectativas</h3>
+            <p>
+              <span itemprop="author">Carlos R.</span> —
+              <time datetime="2026-08-08">8 de agosto de 2026</time>
+            </p>
+            <p aria-label="Calificación: 2 de 5 estrellas">★★☆☆☆</p>
+  
+          <p>
+            El material se sintió más frágil de lo que mostraban las fotos.
+            El servicio de atención sí fue rápido resolviendo mi consulta.
+          </p>
+  
+            <button type="button">Útil (3)</button>
+            <button type="button">Responder</button>
+        </article>
+      </li>
+    </ul>
+    </section>
+    <section aria-labelledby="nueva-resena-titulo">
+      <h3 id="nueva-resena-titulo">Escribir una reseña</h3>
+      <form>
+        <div>
+          <label for="titulo">Título</label>
+          <input type="text" id="titulo" name="titulo" required>
+        </div>
+  
+        <div>
+          <label for="calificacion">Calificación</label>
+          <select id="calificacion" name="calificacion" required>
+            <option value="5">5 - Excelente</option>
+            <option value="4">4 - Muy bueno</option>
+            <option value="3">3 - Bueno</option>
+            <option value="2">2 - Regular</option>
+            <option value="1">1 - Malo</option>
+          </select>
+        </div>
+  
+        <div>
+          <label for="comentario">Comentario</label>
+          <textarea id="comentario" name="comentario" required></textarea>
+        </div>
+  
+        <button type="submit">Publicar reseña</button>
+      </form>
+    </section>
+  </main>
+  <footer>
+  <section aria-labelledby="footer-contacto">
+    <h2 id="footer-contacto">Contacto</h2>
+    <address>
+      <p>Email: <a href="mailto:contacto@sitio.com">contacto@sitio.com</a></p>
+      <p>Teléfono: <a href="tel:+541112345678">+54 11 1234-5678</a></p>
+    </address>
+  </section>
+
+  <nav aria-label="Enlaces del pie de página">
+    <ul>
+      <li><a href="/terminos">Términos y condiciones</a></li>
+      <li><a href="/privacidad">Política de privacidad</a></li>
+      <li><a href="/ayuda">Ayuda</a></li>
+    </ul>
+  </nav>
+
+  <p>&copy; <time datetime="2026">2026</time> Mi Sitio. Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>

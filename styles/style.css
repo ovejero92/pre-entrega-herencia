@@ -1,0 +1,48 @@
+
+/* body {
+
+}
+main {
+    color: red;
+
+}
+main section h2{
+    color: blue;
+
+}
+
+ul li article {
+    border: 2px solid blueviolet;
+} */
+
+header {
+    color: red;
+}
+
+footer {
+    color: #9606a6;
+}
+/* 
+header div nav ul li a {
+
+} */
+
+a {
+    color: inherit;
+}
+footer address p {
+    color: initial;
+}
+
+body{
+    border: initial;
+
+}
+
+address {
+    border: 1px solid forestgreen;
+}
+
+address p {
+    border: initial;
+}
